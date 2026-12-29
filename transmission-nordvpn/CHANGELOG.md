@@ -6,7 +6,14 @@ is built `FROM haugene/transmission-openvpn`). The add-on version is
 
 | Add-on version | Bundles `transmission-openvpn` |
 | -------------- | ------------------------------ |
+| 5.5.3.0        | 5.5.3                 |
 | 5.5.2.0        | 5.5.2                          |
+
+## 5.5.3.0
+
+_Bundles `transmission-openvpn` 5.5.3._
+
+- TODO: summarize upstream changes (auto-generated stub — edit before merging).
 
 ## 5.5.2.0
 
