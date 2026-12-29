@@ -5,7 +5,7 @@
 # launcher that maps the Home Assistant options (/data/options.json) to the
 # environment variables the image already understands. The image ships bash,
 # jq, python3, openssl and dumb-init; only nginx is missing.
-ARG BUILD_FROM=haugene/transmission-openvpn:5.5.2
+ARG BUILD_FROM=haugene/transmission-openvpn:5.5.3
 FROM ${BUILD_FROM}
 
 # Retries: Ubuntu apt over IPv4 HTTP is flaky from this network.

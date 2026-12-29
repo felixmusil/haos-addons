@@ -1,5 +1,5 @@
 name: Transmission (NordVPN)
-version: "5.5.2.0"                 # <haugene version>.<wrapper revision>
+version: "5.5.3.0"                 # <haugene version>.<wrapper revision>
 slug: transmission_nordvpn
 description: Transmission 4 through NordVPN (OpenVPN) with a fail-closed tunnel; Flood UI in the sidebar
 url: https://github.com/felixmusil/haos-addons/tree/main/transmission-nordvpn
